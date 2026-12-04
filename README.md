@@ -13,11 +13,17 @@ This repository contains lab work for **LAB 3** of the Computer Fundamentals & C
 
 ```text
 cse103-lab-LAB3/
-+-- README.md
-+-- MARKDOWN_GUIDE.md
-+-- CHANGELOG.md
-+-- main.py
-+-- .gitignore
+├── src/
+│   └── main.py
+├── tests/
+│   └── test_main.py
+├── docs/
+│   └── setup.md
+├── MARKDOWN_GUIDE.md
+├── CHANGELOG.md
+├── users.json
+├── .gitignore
+└── README.md
 ```
 
 ## Skills Demonstrated
@@ -37,7 +43,7 @@ git clone https://github.com/daizygoyal18/cse103-lab-LAB3.git
 
 cd cse103-lab-LAB3
 
-python3 main.py
+python3 src/main.py
 ```
 
 ## Key Learning Outcomes
